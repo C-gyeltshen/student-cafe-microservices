@@ -1,5 +1,7 @@
 # Go Microservices Walkthrough: Student Cafe App
 
+## [Repo Link](https://github.com/C-gyeltshen/student-cafe-microservices)
+
 This guide will walk you through building and deploying a simple food ordering application. Students can view a list of food items and place an order.
 
 ## 1\. Architecture Overview
